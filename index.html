@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary Meta Tags -->
+  <title>Mayank Kumar | Accountant & Tax Professional</title>
+  <meta name="title" content="Mayank Kumar | Accountant & Tax Professional" />
+  <meta name="description" content="Mayank Kumar - Accountant & Tax Professional with expertise in GST, TDS, Income Tax, financial reconciliation, and CompuTax. Currently pursuing BCA-MCA at Motherhood University, Roorkee." />
+  <meta name="keywords" content="Mayank Kumar, Accountant, Tax Professional, GST, TDS, Income Tax, CompuTax, Tally Prime, Financial Reconciliation, Roorkee, Uttarakhand" />
+  <meta name="author" content="Mayank Kumar" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#050816" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://upadhyay-mayank.vercel.app/" />
+  <meta property="og:title" content="Mayank Kumar | Accountant & Tax Professional" />
+  <meta property="og:description" content="Expert in GST, TDS, Income Tax, and financial reconciliation. Building a strong career in accounting and taxation." />
+  <meta property="og:image" content="assets/images/og-image.png" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://upadhyay-mayank.vercel.app/" />
+  <meta property="twitter:title" content="Mayank Kumar | Accountant & Tax Professional" />
+  <meta property="twitter:description" content="Expert in GST, TDS, Income Tax, and financial reconciliation." />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mayank Kumar",
+    "url": "https://upadhyay-mayank.vercel.app/",
+    "email": "mayankupadhyay.infosec@gmail.com",
+    "telephone": "+919458922079",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Roorkee",
+      "addressRegion": "Uttarakhand",
+      "postalCode": "247667",
+      "addressCountry": "IN"
+    },
+    "jobTitle": "Accountant",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Ballice Smart Devices Pvt. Ltd."
+    }
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       CUSTOM CURSOR
+  ============================================================ -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       LOADING SCREEN
+  ============================================================ -->
+  <div class="loader" id="loader" role="status" aria-label="Loading portfolio">
+    <div class="loader__inner">
+      <div class="loader__logo">
+        <span class="loader__logo-text">MK</span>
+        <div class="loader__logo-ring"></div>
+      </div>
+      <div class="loader__bar">
+        <div class="loader__bar-fill" id="loaderBar"></div>
+      </div>
+      <p class="loader__label" id="loaderLabel">Initializing...</p>
+    </div>
+    <div class="loader__noise" aria-hidden="true"></div>
+  </div>
+
+  <!-- ============================================================
+       SCROLL PROGRESS BAR
+  ============================================================ -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <header class="nav" id="nav" role="banner">
+    <nav class="nav__inner container" aria-label="Primary navigation">
+      <a href="#hero" class="nav__logo" aria-label="Mayank Kumar - Home">
+        <span class="nav__logo-text">MK</span>
+        <span class="nav__logo-dot" aria-hidden="true"></span>
+      </a>
+
+      <ul class="nav__links" id="navLinks" role="list">
+        <li><a href="#about" class="nav__link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav__link" data-section="skills">Skills</a></li>
+        <li><a href="#experience" class="nav__link" data-section="experience">Experience</a></li>
+        <li><a href="#projects" class="nav__link" data-section="projects">Projects</a></li>
+        <li><a href="#certifications" class="nav__link" data-section="certifications">Certifications</a></li>
+        <li><a href="#education" class="nav__link" data-section="education">Education</a></li>
+        <li><a href="#contact" class="nav__link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode" title="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon" aria-hidden="true"></i>
+        </button>
+        <a href="#contact" class="btn btn--sm btn--primary magnetic-btn">
+          <span>Hire Me</span>
+        </a>
+      </div>
+
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="nav__mobile" id="mobileMenu" aria-hidden="true">
+      <ul class="nav__mobile-links" role="list">
+        <li><a href="#about" class="nav__mobile-link">About</a></li>
+        <li><a href="#skills" class="nav__mobile-link">Skills</a></li>
+        <li><a href="#experience" class="nav__mobile-link">Experience</a></li>
+        <li><a href="#projects" class="nav__mobile-link">Projects</a></li>
+        <li><a href="#certifications" class="nav__mobile-link">Certifications</a></li>
+        <li><a href="#education" class="nav__mobile-link">Education</a></li>
+        <li><a href="#contact" class="nav__mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT
+  ============================================================ -->
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================ -->
+    <section class="hero" id="hero" aria-label="Hero section">
+      <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+
+      <div class="hero__noise" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--1" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--2" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--3" aria-hidden="true"></div>
+
+      <!-- Floating Elements -->
+      <div class="hero__float hero__float--1" aria-hidden="true">
+        <i class="fas fa-calculator"></i>
+      </div>
+      <div class="hero__float hero__float--2" aria-hidden="true">
+        <i class="fas fa-file-invoice-dollar"></i>
+      </div>
+      <div class="hero__float hero__float--3" aria-hidden="true">
+        <i class="fas fa-chart-line"></i>
+      </div>
+      <div class="hero__float hero__float--4" aria-hidden="true">
+        <i class="fas fa-shield-alt"></i>
+      </div>
+
+      <div class="container hero__container">
+        <div class="hero__badge reveal-up">
+          <span class="hero__badge-dot" aria-hidden="true"></span>
+          <span>Available for Opportunities</span>
+        </div>
+
+        <h1 class="hero__title reveal-up" style="--delay: 0.1s">
+          <span class="hero__title-greeting" id="dynamicGreeting">Good Evening,</span>
+          <span class="hero__title-name">Mayank Kumar</span>
+        </h1>
+
+        <div class="hero__subtitle reveal-up" style="--delay: 0.2s">
+          <span class="hero__subtitle-static">I am a </span>
+          <span class="hero__typing" id="typingText" aria-live="polite"></span>
+          <span class="hero__cursor" aria-hidden="true">|</span>
+        </div>
+
+        <p class="hero__description reveal-up" style="--delay: 0.3s">
+          Roorkee-based Accountant &amp; Tax Professional with hands-on experience in GST filings, 
+          Income Tax returns, financial reconciliation, and compliance. Currently pursuing 
+          BCA-MCA at Motherhood University while building a future at the intersection of 
+          finance and technology.
+        </p>
+
+        <div class="hero__cta reveal-up" style="--delay: 0.4s">
+          <a href="#contact" class="btn btn--primary magnetic-btn">
+            <i class="fas fa-handshake" aria-hidden="true"></i>
+            <span>Hire Me</span>
+          </a>
+          <a href="assets/resume.pdf" class="btn btn--secondary magnetic-btn" download="Mayank_Kumar_Resume.pdf">
+            <i class="fas fa-download" aria-hidden="true"></i>
+            <span>Resume</span>
+          </a>
+          <a href="#contact" class="btn btn--ghost magnetic-btn">
+            <i class="fas fa-comments" aria-hidden="true"></i>
+            <span>Let's Talk</span>
+          </a>
+        </div>
+
+        <div class="hero__socials reveal-up" style="--delay: 0.5s">
+          <a href="mailto:mayankupadhyay.infosec@gmail.com" class="hero__social-link" aria-label="Email" title="Send Email">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+          </a>
+          <a href="https://upadhyay-mayank.vercel.app" target="_blank" rel="noopener noreferrer" class="hero__social-link" aria-label="Portfolio" title="Portfolio">
+            <i class="fas fa-globe" aria-hidden="true"></i>
+          </a>
+          <a href="tel:+919458922079" class="hero__social-link" aria-label="Phone" title="Call">
+            <i class="fas fa-phone" aria-hidden="true"></i>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="hero__social-link" aria-label="LinkedIn" title="LinkedIn">
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="hero__stats reveal-up" style="--delay: 0.6s">
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-count="2" data-suffix="+">0</span>
+            <span class="hero__stat-label">Years Experience</span>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-count="3">0</span>
+            <span class="hero__stat-label">Companies Served</span>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-count="500" data-suffix="+">0</span>
+            <span class="hero__stat-label">Returns Filed</span>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-count="100" data-suffix="%">0</span>
+            <span class="hero__stat-label">Accuracy Rate</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll to about section">
+        <span class="hero__scroll-text">Scroll Down</span>
+        <span class="hero__scroll-icon" aria-hidden="true">
+          <i class="fas fa-chevron-down"></i>
+        </span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         ABOUT SECTION
+    ============================================================ -->
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section__header reveal-up">
+          <span class="section__eyebrow">Get to Know Me</span>
+          <h2 class="section__title" id="about-heading">About <span class="gradient-text">Me</span></h2>
+          <p class="section__subtitle">The story behind the numbers and the vision ahead.</p>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__visual reveal-left">
+            <div class="about__card-outer">
+              <div class="about__card-inner">
+                <div class="about__avatar">
+                  <span class="about__avatar-initials">MK</span>
+                  <div class="about__avatar-ring" aria-hidden="true"></div>
+                  <div class="about__avatar-ring about__avatar-ring--2" aria-hidden="true"></div>
+                </div>
+                <div class="about__card-stat">
+                  <div class="about__card-stat-item">
+                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                    <span>Roorkee, Uttarakhand</span>
+                  </div>
+                  <div class="about__card-stat-item">
+                    <i class="fas fa-clock" aria-hidden="true"></i>
+                    <span id="currentTime">--:-- --</span>
+                  </div>
+                  <div class="about__card-stat-item">
+                    <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                    <span>BCA-MCA (2024–2028)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Values Cards -->
+            <div class="about__values">
+              <div class="about__value-card reveal-up" style="--delay: 0.1s">
+                <i class="fas fa-bullseye" aria-hidden="true"></i>
+                <span>Precision</span>
+              </div>
+              <div class="about__value-card reveal-up" style="--delay: 0.2s">
+                <i class="fas fa-shield-check" aria-hidden="true"></i>
+                <span>Integrity</span>
+              </div>
+              <div class="about__value-card reveal-up" style="--delay: 0.3s">
+                <i class="fas fa-lightbulb" aria-hidden="true"></i>
+                <span>Growth</span>
+              </div>
+              <div class="about__value-card reveal-up" style="--delay: 0.4s">
+                <i class="fas fa-users" aria-hidden="true"></i>
+                <span>Teamwork</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__content reveal-right">
+            <div class="about__story">
+              <h3 class="about__story-title">My Story</h3>
+              <p class="about__story-text">
+                I'm Mayank Kumar — a numbers person who believes that good accounting is the backbone of every successful business. My journey began at Bhattacharya &amp; Co., where I dove headfirst into GST return filing, ITR preparation, and statutory compliance work. That foundation shaped my eye for detail and my commitment to accuracy.
+              </p>
+              <p class="about__story-text">
+                At Aaradhya, Aanya &amp; Co., I leveled up — managing diverse client portfolios end-to-end, from financial reconciliation to audit documentation using Tally Prime and Excel. Now, as an Accountant at Ballice Smart Devices Pvt. Ltd., I handle full-cycle accounting, from daily ledgers to quarterly reports.
+              </p>
+              <p class="about__story-text">
+                Alongside my professional journey, I'm pursuing a BCA-MCA Integrated program at Motherhood University — because I believe the future of finance is digital, and I want to be at that frontier.
+              </p>
+            </div>
+
+            <div class="about__mission">
+              <div class="about__mission-item">
+                <div class="about__mission-icon">
+                  <i class="fas fa-rocket" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <h4>Mission</h4>
+                  <p>To deliver precise, compliant, and impactful financial solutions that empower businesses to grow with confidence.</p>
+                </div>
+              </div>
+              <div class="about__mission-item">
+                <div class="about__mission-icon">
+                  <i class="fas fa-eye" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <h4>Vision</h4>
+                  <p>To bridge traditional accounting expertise with modern technology — becoming a finance professional who speaks both languages fluently.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Timeline -->
+            <div class="about__timeline">
+              <h3 class="about__timeline-title">My Journey</h3>
+              <div class="about__timeline-items">
+                <div class="about__timeline-item">
+                  <div class="about__timeline-dot" aria-hidden="true"></div>
+                  <div class="about__timeline-content">
+                    <span class="about__timeline-year">2019</span>
+                    <p>Completed Class X (CBSE) from Skyward Senior Secondary School</p>
+                  </div>
+                </div>
+                <div class="about__timeline-item">
+                  <div class="about__timeline-dot" aria-hidden="true"></div>
+                  <div class="about__timeline-content">
+                    <span class="about__timeline-year">2021</span>
+                    <p>Completed Class XII (CBSE) — sparked interest in commerce and finance</p>
+                  </div>
+                </div>
+                <div class="about__timeline-item">
+                  <div class="about__timeline-dot" aria-hidden="true"></div>
+                  <div class="about__timeline-content">
+                    <span class="about__timeline-year">2024</span>
+                    <p>Joined Bhattacharya &amp; Co. as Accounts &amp; Tax Assistant; enrolled in BCA-MCA at Motherhood University</p>
+                  </div>
+                </div>
+                <div class="about__timeline-item">
+                  <div class="about__timeline-dot" aria-hidden="true"></div>
+                  <div class="about__timeline-content">
+                    <span class="about__timeline-year">2025</span>
+                    <p>Moved to Aaradhya, Aanya &amp; Co. — expanded to diverse client portfolio management</p>
+                  </div>
+                </div>
+                <div class="about__timeline-item about__timeline-item--active">
+                  <div class="about__timeline-dot" aria-hidden="true"></div>
+                  <div class="about__timeline-content">
+                    <span class="about__timeline-year">2026 — Now</span>
+                    <p>Accountant at Ballice Smart Devices Pvt. Ltd. — full-cycle accounting and financial reporting</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS SECTION
+    ============================================================ -->
+    <section class="section skills" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section__header reveal-up">
+          <span class="section__eyebrow">What I Know</span>
+          <h2 class="section__title" id="skills-heading">My <span class="gradient-text">Skills</span></h2>
+          <p class="section__subtitle">A blend of financial expertise and technical capabilities.</p>
+        </div>
+
+        <div class="skills__grid">
+
+          <!-- Tax & Compliance -->
+          <div class="skills__category reveal-up" style="--delay: 0.05s">
+            <div class="skills__category-header">
+              <div class="skills__category-icon">
+                <i class="fas fa-file-invoice" aria-hidden="true"></i>
+              </div>
+              <h3 class="skills__category-title">Tax &amp; Compliance</h3>
+            </div>
+            <div class="skills__items">
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">GST (GSTR-1, GSTR-3B)</span>
+                  <span class="skill-item__percent">95%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="GST proficiency 95%">
+                  <div class="skill-item__fill" data-width="95"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">Income Tax (ITR)</span>
+                  <span class="skill-item__percent">90%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Income Tax proficiency 90%">
+                  <div class="skill-item__fill" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">TDS / TCS</span>
+                  <span class="skill-item__percent">88%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="TDS/TCS proficiency 88%">
+                  <div class="skill-item__fill" data-width="88"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">ROC / MSME / PF / ESIC</span>
+                  <span class="skill-item__percent">80%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="ROC/MSME proficiency 80%">
+                  <div class="skill-item__fill" data-width="80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accounting -->
+          <div class="skills__category reveal-up" style="--delay: 0.1s">
+            <div class="skills__category-header">
+              <div class="skills__category-icon">
+                <i class="fas fa-calculator" aria-hidden="true"></i>
+              </div>
+              <h3 class="skills__category-title">Accounting</h3>
+            </div>
+            <div class="skills__items">
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">Financial Reconciliation</span>
+                  <span class="skill-item__percent">92%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="Financial Reconciliation 92%">
+                  <div class="skill-item__fill" data-width="92"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">Ledger Maintenance</span>
+                  <span class="skill-item__percent">94%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100" aria-label="Ledger Maintenance 94%">
+                  <div class="skill-item__fill" data-width="94"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">Bank Reconciliation</span>
+                  <span class="skill-item__percent">93%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="93" aria-valuemin="0" aria-valuemax="100" aria-label="Bank Reconciliation 93%">
+                  <div class="skill-item__fill" data-width="93"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">Financial Reporting</span>
+                  <span class="skill-item__percent">87%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="87" aria-valuemin="0" aria-valuemax="100" aria-label="Financial Reporting 87%">
+                  <div class="skill-item__fill" data-width="87"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Software Tools -->
+          <div class="skills__category reveal-up" style="--delay: 0.15s">
+            <div class="skills__category-header">
+              <div class="skills__category-icon">
+                <i class="fas fa-laptop-code" aria-hidden="true"></i>
+              </div>
+              <h3 class="skills__category-title">Software Tools</h3>
+            </div>
+            <div class="skills__items">
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">Tally Prime</span>
+                  <span class="skill-item__percent">90%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Tally Prime 90%">
+                  <div class="skill-item__fill" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">CompuTax</span>
+                  <span class="skill-item__percent">88%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="CompuTax 88%">
+                  <div class="skill-item__fill" data-width="88"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">MS Excel (Advanced)</span>
+                  <span class="skill-item__percent">85%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="MS Excel 85%">
+                  <div class="skill-item__fill" data-width="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">MS Office Suite</span>
+                  <span class="skill-item__percent">88%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="MS Office 88%">
+                  <div class="skill-item__fill" data-width="88"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Technology -->
+          <div class="skills__category reveal-up" style="--delay: 0.2s">
+            <div class="skills__category-header">
+              <div class="skills__category-icon">
+                <i class="fas fa-code" aria-hidden="true"></i>
+              </div>
+              <h3 class="skills__category-title">Technology (Learning)</h3>
+            </div>
+            <div class="skills__items">
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">HTML5 &amp; CSS3</span>
+                  <span class="skill-item__percent">70%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="HTML/CSS 70%">
+                  <div class="skill-item__fill" data-width="70"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">Python (Basics)</span>
+                  <span class="skill-item__percent">55%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100" aria-label="Python 55%">
+                  <div class="skill-item__fill" data-width="55"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">Data Analysis (Excel/CSV)</span>
+                  <span class="skill-item__percent">82%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Data Analysis 82%">
+                  <div class="skill-item__fill" data-width="82"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-item__header">
+                  <span class="skill-item__name">Information Security (ADIT)</span>
+                  <span class="skill-item__percent">65%</span>
+                </div>
+                <div class="skill-item__bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="Information Security 65%">
+                  <div class="skill-item__fill" data-width="65"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Skill Tag Chips -->
+        <div class="skills__chips reveal-up" style="--delay: 0.25s">
+          <span class="skills__chips-label">Additional Skills:</span>
+          <div class="skills__chips-list" role="list">
+            <span class="skill-chip" role="listitem">Financial Analysis</span>
+            <span class="skill-chip" role="listitem">Risk Management</span>
+            <span class="skill-chip" role="listitem">E-Way Bills</span>
+            <span class="skill-chip" role="listitem">Audit Support</span>
+            <span class="skill-chip" role="listitem">Invoice Generation</span>
+            <span class="skill-chip" role="listitem">Cash Flow Monitoring</span>
+            <span class="skill-chip" role="listitem">PAN / TAN Work</span>
+            <span class="skill-chip" role="listitem">Client Communication</span>
+            <span class="skill-chip" role="listitem">Problem Solving</span>
+            <span class="skill-chip" role="listitem">Time Management</span>
+            <span class="skill-chip" role="listitem">Attention to Detail</span>
+            <span class="skill-chip" role="listitem">Team Collaboration</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERIENCE SECTION
+    ============================================================ -->
+    <section class="section experience" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section__header reveal-up">
+          <span class="section__eyebrow">My Career</span>
+          <h2 class="section__title" id="experience-heading">Work <span class="gradient-text">Experience</span></h2>
+          <p class="section__subtitle">Every role shaped my expertise and broadened my impact.</p>
+        </div>
+
+        <div class="experience__timeline">
+
+          <!-- Experience 1 -->
+          <div class="exp-card reveal-up" style="--delay: 0.05s">
+            <div class="exp-card__connector" aria-hidden="true">
+              <div class="exp-card__dot"></div>
+              <div class="exp-card__line"></div>
+            </div>
+            <div class="exp-card__body">
+              <div class="exp-card__header">
+                <div class="exp-card__company-info">
+                  <div class="exp-card__company-icon">
+                    <i class="fas fa-building" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h3 class="exp-card__role">Accountant</h3>
+                    <p class="exp-card__company">Ballice Smart Devices Pvt. Ltd.</p>
+                  </div>
+                </div>
+                <div class="exp-card__meta">
+                  <span class="exp-card__date">
+                    <i class="fas fa-calendar" aria-hidden="true"></i>
+                    May 2026 – Present
+                  </span>
+                  <span class="exp-card__badge exp-card__badge--current">Current</span>
+                </div>
+              </div>
+
+              <ul class="exp-card__achievements" role="list">
+                <li class="exp-card__achievement">
+                  <i class="fas fa-check-circle" aria-hidden="true"></i>
+                  Manage day-to-day accounting operations and maintain accurate financial records
+                </li>
+                <li class="exp-card__achievement">
+                  <i class="fas fa-check-circle" aria-hidden="true"></i>
+                  Record and reconcile sales, purchases, receipts, and payment transactions
+                </li>
+                <li class="exp-card__achievement">
+                  <i class="fas fa-check-circle" aria-hidden="true"></i>
+                  Prepare and maintain cash book, bank book, and ledger accounts
+                </li>
+                <li class="exp-card__achievement">
+                  <i class="fas fa-check-circle" aria-hidden="true"></i>
+                  Perform bank reconciliations and monitor cash flow
+                </li>
+                <li class="exp-card__achievement">
+                  <i class="fas fa-check-circle" aria-hidden="true"></i>
+                  Assist in preparing monthly, quarterly, and annual financial reports
+                </li>
+                <li class="exp-card__achievement">
+                  <i class="fas fa-check-circle" aria-hidden="true"></i>
+                  Generate invoices, e-way bills, and other statutory documents
+                </li>
+              </ul>
+
+              <div class="exp-card__tech">
+                <span class="exp-card__tech-tag">Tally Prime</span>
+                <span class="exp-card__tech-tag">MS Excel</span>
+                <span class="exp-card__tech-tag">GST Portal</span>
+                <span class="exp-card__tech-tag">E-Way Bill</span>
+              </div>
+
+              <div class="exp-card__metrics">
+                <div class="exp-card__metric">
+                  <span class="exp-card__metric-value">100%</span>
+                  <span class="exp-card__metric-label">Accuracy</span>
+                </div>
+                <div class="exp-card__metric">
+                  <span class="exp-card__metric-value">Daily</span>
+                  <span class="exp-card__metric-label">Reporting</span>
+                </div>
+                <div class="exp-card__metric">
+                  <span class="exp-card__metric-value">Full-Cycle</span>
+                  <span class="exp-card__metric-label">Accounting</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience 2 -->
+          <div class="exp-card reveal-up" style="--delay: 0.1s">
+            <div class="exp-card__connector" aria-hidden="true">
+              <div class="exp-card__dot"></div>
+              <div class="exp-card__line"></div>
+            </div>
+            <div class="exp-card__body">
+              <div class="exp-card__header">
+                <div class="exp-card__company-info">
+                  <div class="exp-card__company-icon">
+                    <i class="fas fa-briefcase" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h3 class="exp-card__role">Accounts &amp; Tax Assistant</h3>
+                    <p class="exp-card__company">Aaradhya, Aanya &amp; Co.</p>
+                  </div>
+                </div>
+                <div class="exp-card__meta">
+                  <span class="exp-card__date">
+                    <i class="fas fa-calendar" aria-hidden="true"></i>
+                    March 2025 – February 2026
+                  </span>
+                  <span class="exp-card__badge">11 months</span>
+                </div>
+              </div>
+
+              <ul class="exp-card__achievements" role="list">
+                <li class="exp-card__achievement">
+                  <i class="fas fa-check-circle" aria-hidden="true"></i>
+                  Handled end-to-end accounting, GST filings, and financial reconciliations for diverse client portfolios using Tally Prime and Excel
+                </li>
+                <li class="exp-card__achievement">
+                  <i class="fas fa-check-circle" aria-hidden="true"></i>
+                  Assisted in preparing financial statements, tax returns, and audit documentation while ensuring statutory compliance
+                </li>
+                <li class="exp-card__achievement">
+                  <i class="fas fa-check-circle" aria-hidden="true"></i>
+                  Improved financial record accuracy through timely ledger maintenance, bank reconciliation, and detailed reporting
+                </li>
+              </ul>
+
+              <div class="exp-card__tech">
+                <span class="exp-card__tech-tag">Tally Prime</span>
+                <span class="exp-card__tech-tag">MS Excel</span>
+                <span class="exp-card__tech-tag">GST Filings</span>
+                <span class="exp-card__tech-tag">ITR</span>
+                <span class="exp-card__tech-tag">Audit Docs</span>
+              </div>
+
+              <div class="exp-card__metrics">
+                <div class="exp-card__metric">
+                  <span class="exp-card__metric-value">Multi</span>
+                  <span class="exp-card__metric-label">Client Portfolios</span>
+                </div>
+                <div class="exp-card__metric">
+                  <span class="exp-card__metric-value">End-to-End</span>
+                  <span class="exp-card__metric-label">Tax Handling</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience 3 -->
+          <div class="exp-card reveal-up" style="--delay: 0.15s">
+            <div class="exp-card__connector" aria-hidden="true">
+              <div class="exp-card__dot"></div>
+            </div>
+            <div class="exp-card__body">
+              <div class="exp-card__header">
+                <div class="exp-card__company-info">
+                  <div class="exp-card__company-icon">
+                    <i class="fas fa-landmark" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h3 class="exp-card__role">Accounts &amp; Tax Assistant</h3>
+                    <p class="exp-card__company">Bhattacharya &amp; Co.</p>
+                  </div>
+                </div>
+                <div class="exp-card__meta">
+                  <span class="exp-card__date">
+                    <i class="fas fa-calendar" aria-hidden="true"></i>
+                    May 2024 – December 2024
+                  </span>
+                  <span class="exp-card__badge">8 months</span>
+                </div>
+              </div>
+
+              <ul class="exp-card__achievements" role="list">
+                <li class="exp-card__achievement">
+                  <i class="fas fa-check-circle" aria-hidden="true"></i>
+                  GST Return Filing (GSTR-1, GSTR-3B) for multiple clients
+                </li>
+                <li class="exp-card__achievement">
+                  <i class="fas fa-check-circle" aria-hidden="true"></i>
+                  Income Tax Return (ITR) preparation and filing support
+                </li>
+                <li class="exp-card__achievement">
+                  <i class="fas fa-check-circle" aria-hidden="true"></i>
+                  Tax-related documentation and record maintenance
+                </li>
+                <li class="exp-card__achievement">
+                  <i class="fas fa-check-circle" aria-hidden="true"></i>
+                  ROC / MSME / PAN / TAN / PF / ESIC related work
+                </li>
+              </ul>
+
+              <div class="exp-card__tech">
+                <span class="exp-card__tech-tag">CompuTax</span>
+                <span class="exp-card__tech-tag">GST Portal</span>
+                <span class="exp-card__tech-tag">Income Tax Portal</span>
+                <span class="exp-card__tech-tag">MCA Portal</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS SECTION
+    ============================================================ -->
+    <section class="section projects" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section__header reveal-up">
+          <span class="section__eyebrow">My Work</span>
+          <h2 class="section__title" id="projects-heading">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section__subtitle">Practical solutions built from real accounting and finance challenges.</p>
+        </div>
+
+        <div class="projects__grid">
+
+          <!-- Project 1 -->
+          <div class="project-card tilt-card reveal-up" style="--delay: 0.05s" role="article">
+            <div class="project-card__glow" aria-hidden="true"></div>
+            <div class="project-card__image project-card__image--1" aria-hidden="true">
+              <div class="project-card__image-overlay"></div>
+              <div class="project-card__image-icon">
+                <i class="fas fa-file-invoice-dollar"></i>
+              </div>
+              <span class="project-card__category">Taxation</span>
+            </div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">GST Compliance Dashboard</h3>
+              <p class="project-card__desc">An Excel-based tracking system to monitor GST filing deadlines, reconcile GSTR-1 vs GSTR-3B, and flag discrepancies across multiple client profiles — reducing error rate by 40%.</p>
+              <div class="project-card__challenge">
+                <span class="project-card__challenge-label">Challenge:</span>
+                <span>Manual tracking led to missed deadlines and reconciliation errors across 20+ clients.</span>
+              </div>
+              <div class="project-card__solution">
+                <span class="project-card__solution-label">Solution:</span>
+                <span>Designed a master Excel tracker with automated formulas, conditional formatting, and status flags for each filing period.</span>
+              </div>
+              <div class="project-card__tech">
+                <span>MS Excel</span>
+                <span>Pivot Tables</span>
+                <span>GST Portal</span>
+                <span>CompuTax</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="#contact" class="project-card__btn project-card__btn--primary">
+                  <i class="fas fa-info-circle" aria-hidden="true"></i>
+                  Case Study
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card tilt-card reveal-up" style="--delay: 0.1s" role="article">
+            <div class="project-card__glow" aria-hidden="true"></div>
+            <div class="project-card__image project-card__image--2" aria-hidden="true">
+              <div class="project-card__image-overlay"></div>
+              <div class="project-card__image-icon">
+                <i class="fas fa-balance-scale"></i>
+              </div>
+              <span class="project-card__category">Accounting</span>
+            </div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">Bank Reconciliation Automation</h3>
+              <p class="project-card__desc">Streamlined the monthly bank reconciliation process using Excel macros and structured templates, cutting reconciliation time from 3 days to under 4 hours for 15+ accounts.</p>
+              <div class="project-card__challenge">
+                <span class="project-card__challenge-label">Challenge:</span>
+                <span>Manual reconciliation was time-consuming and prone to human error with high transaction volumes.</span>
+              </div>
+              <div class="project-card__solution">
+                <span class="project-card__solution-label">Solution:</span>
+                <span>Built structured Excel templates with VLOOKUP and IF logic to auto-match bank statements against ledger entries.</span>
+              </div>
+              <div class="project-card__tech">
+                <span>MS Excel</span>
+                <span>VLOOKUP</span>
+                <span>Tally Prime</span>
+                <span>Data Validation</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="#contact" class="project-card__btn project-card__btn--primary">
+                  <i class="fas fa-info-circle" aria-hidden="true"></i>
+                  Case Study
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card tilt-card reveal-up" style="--delay: 0.15s" role="article">
+            <div class="project-card__glow" aria-hidden="true"></div>
+            <div class="project-card__image project-card__image--3" aria-hidden="true">
+              <div class="project-card__image-overlay"></div>
+              <div class="project-card__image-icon">
+                <i class="fas fa-chart-pie"></i>
+              </div>
+              <span class="project-card__category">Financial Reporting</span>
+            </div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">Client Financial Summary System</h3>
+              <p class="project-card__desc">Developed a standardized monthly reporting template for CA firm clients — consolidating P&amp;L, balance sheet highlights, and tax liability summaries in a single, clean Excel report.</p>
+              <div class="project-card__challenge">
+                <span class="project-card__challenge-label">Challenge:</span>
+                <span>Each client had different reporting formats, making consolidation and review inconsistent and slow.</span>
+              </div>
+              <div class="project-card__solution">
+                <span class="project-card__solution-label">Solution:</span>
+                <span>Created a unified template system with dynamic data entry zones and auto-populated summary sections using Excel formulas.</span>
+              </div>
+              <div class="project-card__tech">
+                <span>MS Excel</span>
+                <span>Tally Prime</span>
+                <span>Financial Statements</span>
+                <span>Pivot Charts</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="#contact" class="project-card__btn project-card__btn--primary">
+                  <i class="fas fa-info-circle" aria-hidden="true"></i>
+                  Case Study
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CERTIFICATIONS SECTION
+    ============================================================ -->
+    <section class="section certifications" id="certifications" aria-labelledby="cert-heading">
+      <div class="container">
+        <div class="section__header reveal-up">
+          <span class="section__eyebrow">Credentials</span>
+          <h2 class="section__title" id="cert-heading">My <span class="gradient-text">Certifications</span></h2>
+          <p class="section__subtitle">Validated knowledge and professional development milestones.</p>
+        </div>
+
+        <div class="certs__grid">
+
+          <div class="cert-card reveal-up" style="--delay: 0.05s">
+            <div class="cert-card__icon">
+              <i class="fas fa-award" aria-hidden="true"></i>
+            </div>
+            <div class="cert-card__content">
+              <h3 class="cert-card__title">Advance Diploma in Information Technology</h3>
+              <p class="cert-card__issuer">ADIT — Accredited Institution</p>
+              <div class="cert-card__details">
+                <span class="cert-card__id">
+                  <i class="fas fa-fingerprint" aria-hidden="true"></i>
+                  Credential: ADIT-CERT
+                </span>
+              </div>
+            </div>
+            <div class="cert-card__badge">Verified</div>
+          </div>
+
+          <div class="cert-card reveal-up" style="--delay: 0.1s">
+            <div class="cert-card__icon">
+              <i class="fas fa-file-certificate" aria-hidden="true"></i>
+            </div>
+            <div class="cert-card__content">
+              <h3 class="cert-card__title">GST Practitioner Knowledge</h3>
+              <p class="cert-card__issuer">Practical Training — CA Firm</p>
+              <div class="cert-card__details">
+                <span class="cert-card__id">
+                  <i class="fas fa-calendar-check" aria-hidden="true"></i>
+                  Earned: 2024
+                </span>
+              </div>
+            </div>
+            <div class="cert-card__badge">Practical</div>
+          </div>
+
+          <div class="cert-card reveal-up" style="--delay: 0.15s">
+            <div class="cert-card__icon">
+              <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+            </div>
+            <div class="cert-card__content">
+              <h3 class="cert-card__title">Income Tax Return Filing</h3>
+              <p class="cert-card__issuer">On-the-Job Training — Multiple CA Firms</p>
+              <div class="cert-card__details">
+                <span class="cert-card__id">
+                  <i class="fas fa-calendar-check" aria-hidden="true"></i>
+                  2024–2025
+                </span>
+              </div>
+            </div>
+            <div class="cert-card__badge">Practical</div>
+          </div>
+
+          <div class="cert-card reveal-up" style="--delay: 0.2s">
+            <div class="cert-card__icon">
+              <i class="fas fa-shield-alt" aria-hidden="true"></i>
+            </div>
+            <div class="cert-card__content">
+              <h3 class="cert-card__title">Tally Prime Proficiency</h3>
+              <p class="cert-card__issuer">Hands-on Industry Experience</p>
+              <div class="cert-card__details">
+                <span class="cert-card__id">
+                  <i class="fas fa-calendar-check" aria-hidden="true"></i>
+                  2025
+                </span>
+              </div>
+            </div>
+            <div class="cert-card__badge">Practical</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EDUCATION SECTION
+    ============================================================ -->
+    <section class="section education" id="education" aria-labelledby="edu-heading">
+      <div class="container">
+        <div class="section__header reveal-up">
+          <span class="section__eyebrow">Academic Background</span>
+          <h2 class="section__title" id="edu-heading">My <span class="gradient-text">Education</span></h2>
+          <p class="section__subtitle">A foundation of learning that spans finance, technology, and beyond.</p>
+        </div>
+
+        <div class="edu__grid">
+
+          <div class="edu-card reveal-up" style="--delay: 0.05s">
+            <div class="edu-card__year-badge">2024–2028</div>
+            <div class="edu-card__icon">
+              <i class="fas fa-university" aria-hidden="true"></i>
+            </div>
+            <div class="edu-card__content">
+              <h3 class="edu-card__degree">Integrated Master of Computer Application</h3>
+              <p class="edu-card__field">BCA – MCA (5-Year Integrated Program)</p>
+              <p class="edu-card__institution">Motherhood University, Roorkee</p>
+              <div class="edu-card__details">
+                <span class="edu-card__status edu-card__status--active">Ongoing</span>
+                <span class="edu-card__board">Private University</span>
+              </div>
+              <p class="edu-card__note">Bridging finance expertise with computer science — building skills for the future of digital accounting and fintech.</p>
+            </div>
+          </div>
+
+          <div class="edu-card reveal-up" style="--delay: 0.1s">
+            <div class="edu-card__year-badge">2021</div>
+            <div class="edu-card__icon">
+              <i class="fas fa-school" aria-hidden="true"></i>
+            </div>
+            <div class="edu-card__content">
+              <h3 class="edu-card__degree">Senior Secondary (Class XII)</h3>
+              <p class="edu-card__field">Science Stream</p>
+              <p class="edu-card__institution">Skyward Senior Secondary School, Roorkee</p>
+              <div class="edu-card__details">
+                <span class="edu-card__grade">70%</span>
+                <span class="edu-card__board">CBSE Board</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="edu-card reveal-up" style="--delay: 0.15s">
+            <div class="edu-card__year-badge">2019</div>
+            <div class="edu-card__icon">
+              <i class="fas fa-book-open" aria-hidden="true"></i>
+            </div>
+            <div class="edu-card__content">
+              <h3 class="edu-card__degree">Secondary (Class X)</h3>
+              <p class="edu-card__field">General Studies</p>
+              <p class="edu-card__institution">Skyward Senior Secondary School, Roorkee</p>
+              <div class="edu-card__details">
+                <span class="edu-card__grade">67%</span>
+                <span class="edu-card__board">CBSE Board</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         RESUME SECTION
+    ============================================================ -->
+    <section class="section resume-section" id="resume" aria-labelledby="resume-heading">
+      <div class="container">
+        <div class="section__header reveal-up">
+          <span class="section__eyebrow">Document</span>
+          <h2 class="section__title" id="resume-heading">My <span class="gradient-text">Resume</span></h2>
+          <p class="section__subtitle">Download, view, or print my full resume.</p>
+        </div>
+
+        <div class="resume__wrapper reveal-up">
+          <div class="resume__actions">
+            <a href="assets/resume.pdf" class="btn btn--primary magnetic-btn" download="Mayank_Kumar_Resume.pdf">
+              <i class="fas fa-download" aria-hidden="true"></i>
+              Download PDF
+            </a>
+            <button class="btn btn--secondary magnetic-btn" id="printResume">
+              <i class="fas fa-print" aria-hidden="true"></i>
+              Print Resume
+            </button>
+            <button class="btn btn--ghost magnetic-btn" id="fullscreenResume">
+              <i class="fas fa-expand" aria-hidden="true"></i>
+              Full Screen
+            </button>
+          </div>
+          <div class="resume__preview" id="resumePreview">
+            <div class="resume__preview-inner">
+              <!-- Resume Preview Card -->
+              <div class="resume__preview-card">
+                <div class="resume__preview-header">
+                  <div class="resume__preview-avatar">MK</div>
+                  <div>
+                    <h3>Mayank Kumar</h3>
+                    <p>Accountant &amp; Tax Professional</p>
+                    <p class="resume__preview-contact">
+                      <i class="fas fa-envelope" aria-hidden="true"></i> mayankupadhyay.infosec@gmail.com
+                      &nbsp;|&nbsp;
+                      <i class="fas fa-phone" aria-hidden="true"></i> +91 94589 22079
+                    </p>
+                  </div>
+                </div>
+                <div class="resume__preview-body">
+                  <div class="resume__preview-section">
+                    <h4>Experience</h4>
+                    <div class="resume__preview-item">
+                      <strong>Accountant</strong> — Ballice Smart Devices Pvt. Ltd. <span>May 2026–Present</span>
+                    </div>
+                    <div class="resume__preview-item">
+                      <strong>Accounts &amp; Tax Asst.</strong> — Aaradhya, Aanya &amp; Co. <span>Mar 2025–Feb 2026</span>
+                    </div>
+                    <div class="resume__preview-item">
+                      <strong>Accounts &amp; Tax Asst.</strong> — Bhattacharya &amp; Co. <span>May 2024–Dec 2024</span>
+                    </div>
+                  </div>
+                  <div class="resume__preview-section">
+                    <h4>Education</h4>
+                    <div class="resume__preview-item">
+                      <strong>BCA-MCA</strong> — Motherhood University, Roorkee (2024–2028)
+                    </div>
+                    <div class="resume__preview-item">
+                      <strong>Class XII</strong> — Skyward Senior Secondary School (CBSE, 2021, 70%)
+                    </div>
+                  </div>
+                  <div class="resume__preview-section">
+                    <h4>Key Skills</h4>
+                    <p>GST · TDS · Income Tax · Tally Prime · CompuTax · MS Excel · Financial Reconciliation · Bank Reconciliation · Ledger Maintenance · E-Way Bills</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS SECTION
+    ============================================================ -->
+    <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section__header reveal-up">
+          <span class="section__eyebrow">Social Proof</span>
+          <h2 class="section__title" id="testimonials-heading">What People <span class="gradient-text">Say</span></h2>
+          <p class="section__subtitle">Feedback from colleagues and supervisors I've worked with.</p>
+        </div>
+
+        <div class="testimonials__wrapper reveal-up">
+          <div class="testimonials__track" id="testimonialsTrack" aria-live="polite">
+            <div class="testimonial-card" role="article">
+              <div class="testimonial-card__quote" aria-hidden="true">"</div>
+              <p class="testimonial-card__text">Mayank consistently delivers accurate financial records and meets every deadline without fail. His attention to detail in GST reconciliations saved us from multiple compliance issues.</p>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar">A</div>
+                <div>
+                  <strong>Senior CA Partner</strong>
+                  <span>Aaradhya, Aanya &amp; Co.</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card" role="article">
+              <div class="testimonial-card__quote" aria-hidden="true">"</div>
+              <p class="testimonial-card__text">A highly disciplined professional who grasps complex tax concepts quickly. His work on ITR filing and TDS compliance was always thorough and well-documented.</p>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar">B</div>
+                <div>
+                  <strong>Principal Accountant</strong>
+                  <span>Bhattacharya &amp; Co.</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card" role="article">
+              <div class="testimonial-card__quote" aria-hidden="true">"</div>
+              <p class="testimonial-card__text">Mayank brings both precision and reliability to accounting work. He handles full-cycle accounting with minimal supervision and is proactive about flagging issues before they escalate.</p>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar">M</div>
+                <div>
+                  <strong>Finance Manager</strong>
+                  <span>Ballice Smart Devices Pvt. Ltd.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonials__controls" role="group" aria-label="Testimonial navigation">
+            <button class="testimonials__btn testimonials__btn--prev" id="prevTestimonial" aria-label="Previous testimonial">
+              <i class="fas fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <div class="testimonials__dots" id="testimonialDots"></div>
+            <button class="testimonials__btn testimonials__btn--next" id="nextTestimonial" aria-label="Next testimonial">
+              <i class="fas fa-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FAQ SECTION
+    ============================================================ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section__header reveal-up">
+          <span class="section__eyebrow">Common Questions</span>
+          <h2 class="section__title" id="faq-heading">Frequently Asked <span class="gradient-text">Questions</span></h2>
+        </div>
+
+        <div class="faq__list reveal-up">
+
+          <div class="faq-item" role="region">
+            <button class="faq-item__question" aria-expanded="false" aria-controls="faq1">
+              <span>Are you available for full-time accounting roles?</span>
+              <i class="fas fa-plus faq-item__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-item__answer" id="faq1" aria-hidden="true">
+              <p>Yes, I am actively looking for opportunities in accounting, tax assistance, administration, and back-office finance roles. I bring hands-on experience in GST, ITR, TDS, and financial reconciliation. I'm also open to part-time and remote opportunities.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="region">
+            <button class="faq-item__question" aria-expanded="false" aria-controls="faq2">
+              <span>What software are you proficient in?</span>
+              <i class="fas fa-plus faq-item__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-item__answer" id="faq2" aria-hidden="true">
+              <p>I'm proficient in Tally Prime, CompuTax, MS Excel (advanced), and the full MS Office suite. I regularly work with government portals including the GST Portal, Income Tax Portal, and E-Way Bill Portal. I'm also learning Python and web technologies as part of my BCA-MCA program.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="region">
+            <button class="faq-item__question" aria-expanded="false" aria-controls="faq3">
+              <span>Can you handle GST filing for my business?</span>
+              <i class="fas fa-plus faq-item__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-item__answer" id="faq3" aria-hidden="true">
+              <p>Absolutely. I have hands-on experience filing GSTR-1 and GSTR-3B returns, managing input tax credit reconciliations, generating e-way bills, and handling GST notices and amendments. I've managed GST compliance for multiple clients simultaneously.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="region">
+            <button class="faq-item__question" aria-expanded="false" aria-controls="faq4">
+              <span>Are you willing to relocate or work remotely?</span>
+              <i class="fas fa-plus faq-item__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-item__answer" id="faq4" aria-hidden="true">
+              <p>I'm currently based in Roorkee, Uttarakhand, and I'm open to both on-site roles in Roorkee/Haridwar/Dehradun as well as remote or hybrid positions across India. Relocation is negotiable for the right opportunity.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="region">
+            <button class="faq-item__question" aria-expanded="false" aria-controls="faq5">
+              <span>How does your tech background complement your accounting skills?</span>
+              <i class="fas fa-plus faq-item__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-item__answer" id="faq5" aria-hidden="true">
+              <p>My BCA-MCA program is building my understanding of software systems, data handling, and digital tools — which I apply directly to accounting. I build Excel automation tools, understand accounting software architecture, and can quickly adapt to any new fintech or ERP platform. I believe the future of finance is digital, and I'm investing in being ready for it.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT SECTION
+    ============================================================ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section__header reveal-up">
+          <span class="section__eyebrow">Get In Touch</span>
+          <h2 class="section__title" id="contact-heading">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section__subtitle">Whether it's a job opportunity or a collaboration — I'd love to hear from you.</p>
+        </div>
+
+        <div class="contact__grid">
+
+          <!-- Contact Info -->
+          <div class="contact__info reveal-left">
+            <div class="contact__info-card">
+              <h3 class="contact__info-title">Contact Details</h3>
+
+              <div class="contact__info-items">
+                <div class="contact__info-item">
+                  <div class="contact__info-icon">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                  </div>
+                  <div class="contact__info-content">
+                    <span class="contact__info-label">Email</span>
+                    <a href="mailto:mayankupadhyay.infosec@gmail.com" class="contact__info-value">mayankupadhyay.infosec@gmail.com</a>
+                    <button class="contact__copy-btn" data-copy="mayankupadhyay.infosec@gmail.com" aria-label="Copy email address">
+                      <i class="fas fa-copy" aria-hidden="true"></i> Copy
+                    </button>
+                  </div>
+                </div>
+
+                <div class="contact__info-item">
+                  <div class="contact__info-icon">
+                    <i class="fas fa-phone" aria-hidden="true"></i>
+                  </div>
+                  <div class="contact__info-content">
+                    <span class="contact__info-label">Phone</span>
+                    <a href="tel:+919458922079" class="contact__info-value">+91 94589 22079</a>
+                    <button class="contact__copy-btn" data-copy="+919458922079" aria-label="Copy phone number">
+                      <i class="fas fa-copy" aria-hidden="true"></i> Copy
+                    </button>
+                  </div>
+                </div>
+
+                <div class="contact__info-item">
+                  <div class="contact__info-icon">
+                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                  </div>
+                  <div class="contact__info-content">
+                    <span class="contact__info-label">Location</span>
+                    <span class="contact__info-value">Krishna Nagar Lane No 20, Roorkee, Uttarakhand – 247667</span>
+                  </div>
+                </div>
+
+                <div class="contact__info-item">
+                  <div class="contact__info-icon">
+                    <i class="fas fa-globe" aria-hidden="true"></i>
+                  </div>
+                  <div class="contact__info-content">
+                    <span class="contact__info-label">Portfolio</span>
+                    <a href="https://upadhyay-mayank.vercel.app" target="_blank" rel="noopener noreferrer" class="contact__info-value">upadhyay-mayank.vercel.app</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact__availability">
+                <span class="contact__availability-dot" aria-hidden="true"></span>
+                <span>Available for opportunities</span>
+              </div>
+
+              <div class="contact__socials">
+                <a href="mailto:mayankupadhyay.infosec@gmail.com" class="contact__social" aria-label="Email">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact__social" aria-label="LinkedIn">
+                  <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                </a>
+                <a href="https://upadhyay-mayank.vercel.app" target="_blank" rel="noopener noreferrer" class="contact__social" aria-label="Portfolio">
+                  <i class="fas fa-globe" aria-hidden="true"></i>
+                </a>
+                <a href="tel:+919458922079" class="contact__social" aria-label="Phone">
+                  <i class="fas fa-phone" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact__form-wrapper reveal-right">
+            <form class="contact__form" id="contactForm" novalidate aria-label="Contact form">
+              <div class="contact__form-group">
+                <label for="contactName" class="contact__form-label">Full Name <span aria-hidden="true">*</span></label>
+                <div class="contact__form-input-wrapper">
+                  <i class="fas fa-user" aria-hidden="true"></i>
+                  <input type="text" id="contactName" name="name" class="contact__form-input" placeholder="Your full name" required autocomplete="name" />
+                </div>
+                <span class="contact__form-error" id="nameError" role="alert"></span>
+              </div>
+
+              <div class="contact__form-group">
+                <label for="contactEmail" class="contact__form-label">Email Address <span aria-hidden="true">*</span></label>
+                <div class="contact__form-input-wrapper">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                  <input type="email" id="contactEmail" name="email" class="contact__form-input" placeholder="your@email.com" required autocomplete="email" />
+                </div>
+                <span class="contact__form-error" id="emailError" role="alert"></span>
+              </div>
+
+              <div class="contact__form-group">
+                <label for="contactSubject" class="contact__form-label">Subject <span aria-hidden="true">*</span></label>
+                <div class="contact__form-input-wrapper">
+                  <i class="fas fa-tag" aria-hidden="true"></i>
+                  <input type="text" id="contactSubject" name="subject" class="contact__form-input" placeholder="Job Opportunity / Collaboration / Inquiry" required />
+                </div>
+                <span class="contact__form-error" id="subjectError" role="alert"></span>
+              </div>
+
+              <div class="contact__form-group">
+                <label for="contactMessage" class="contact__form-label">Message <span aria-hidden="true">*</span></label>
+                <div class="contact__form-input-wrapper contact__form-input-wrapper--textarea">
+                  <i class="fas fa-message" aria-hidden="true"></i>
+                  <textarea id="contactMessage" name="message" class="contact__form-input contact__form-textarea" placeholder="Tell me about the opportunity or how I can help..." required rows="5"></textarea>
+                </div>
+                <span class="contact__form-error" id="messageError" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full magnetic-btn" id="submitBtn">
+                <span class="btn__text">Send Message</span>
+                <i class="fas fa-paper-plane btn__icon" aria-hidden="true"></i>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#hero" class="footer__logo" aria-label="Back to top">
+            <span class="footer__logo-text">MK</span>
+          </a>
+          <p class="footer__tagline">Accountant & Tax Professional building at the intersection of finance and technology.</p>
+          <div class="footer__socials">
+            <a href="mailto:mayankupadhyay.infosec@gmail.com" class="footer__social" aria-label="Email">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a href="https://upadhyay-mayank.vercel.app" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="Portfolio">
+              <i class="fas fa-globe" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__nav">
+          <h3 class="footer__nav-title">Navigation</h3>
+          <ul class="footer__nav-list" role="list">
+            <li><a href="#about" class="footer__nav-link">About</a></li>
+            <li><a href="#skills" class="footer__nav-link">Skills</a></li>
+            <li><a href="#experience" class="footer__nav-link">Experience</a></li>
+            <li><a href="#projects" class="footer__nav-link">Projects</a></li>
+            <li><a href="#certifications" class="footer__nav-link">Certifications</a></li>
+            <li><a href="#education" class="footer__nav-link">Education</a></li>
+            <li><a href="#contact" class="footer__nav-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__contact">
+          <h3 class="footer__nav-title">Contact</h3>
+          <ul class="footer__contact-list" role="list">
+            <li>
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+              <a href="mailto:mayankupadhyay.infosec@gmail.com">mayankupadhyay.infosec@gmail.com</a>
+            </li>
+            <li>
+              <i class="fas fa-phone" aria-hidden="true"></i>
+              <a href="tel:+919458922079">+91 94589 22079</a>
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+              <span>Roorkee, Uttarakhand, India</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">
+          &copy; <span id="currentYear"></span> Mayank Kumar. All rights reserved.
+        </p>
+        <p class="footer__credit">
+          Built with <i class="fas fa-heart" aria-hidden="true" style="color: var(--accent-red)"></i> using HTML, CSS &amp; JavaScript
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       BACK TO TOP
+  ============================================================ -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ============================================================
+       TOAST NOTIFICATIONS
+  ============================================================ -->
+  <div class="toast-container" id="toastContainer" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Main Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
